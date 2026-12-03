@@ -1,0 +1,352 @@
+[
+  {
+    "id": "hw-01",
+    "category": "Perangkat Keras & Arsitektur",
+    "difficulty": "Mudah",
+    "question": "Komponen utama komputer yang bertugas mengeksekusi instruksi program dan melakukan operasi aritmetika serta logika adalah...",
+    "options": [
+      "CPU (Central Processing Unit)",
+      "RAM (Random Access Memory)",
+      "PSU (Power Supply Unit)",
+      "NIC (Network Interface Card)"
+    ],
+    "answer_index": 0,
+    "explanation": "CPU sering disebut sebagai 'otak' komputer karena berisi ALU (Arithmetic Logic Unit) dan Control Unit untuk memproses seluruh instruksi program."
+  },
+  {
+    "id": "hw-02",
+    "category": "Perangkat Keras & Arsitektur",
+    "difficulty": "Mudah",
+    "question": "Apa perbedaan utama antara RAM dan penyimpanan sekunder seperti SSD/HDD?",
+    "options": [
+      "RAM bersifat volatile (data hilang saat listrik mati), sedangkan SSD/HDD bersifat non-volatile",
+      "RAM memiliki kapasitas lebih besar daripada SSD",
+      "SSD hanya bisa dibaca dan tidak bisa ditulis ulang",
+      "RAM terhubung melalui kabel SATA, sedangkan SSD langsung di dalam CPU"
+    ],
+    "answer_index": 0,
+    "explanation": "RAM adalah memori kerja sementara yang membutuhkan daya listrik untuk mempertahankan data (volatile), sedangkan SSD/HDD menyimpan data secara permanen (non-volatile)."
+  },
+  {
+    "id": "hw-03",
+    "category": "Perangkat Keras & Arsitektur",
+    "difficulty": "Menengah",
+    "question": "Dalam sistem bilangan biner yang digunakan komputer, nilai desimal dari bilangan biner 10110 adalah...",
+    "options": [
+      "20",
+      "22",
+      "24",
+      "18"
+    ],
+    "answer_index": 1,
+    "explanation": "10110 dalam biner = (1×16) + (0×8) + (1×4) + (1×2) + (0×1) = 16 + 0 + 4 + 2 + 0 = 22."
+  },
+  {
+    "id": "hw-04",
+    "category": "Perangkat Keras & Arsitektur",
+    "difficulty": "Menengah",
+    "question": "Mengapa SSD (Solid State Drive) jauh lebih cepat dibandingkan HDD (Hard Disk Drive) konvensional?",
+    "options": [
+      "SSD menggunakan piringan magnetik yang berputar lebih cepat",
+      "SSD menggunakan chip memori flash NAND tanpa komponen mekanis yang bergerak",
+      "SSD tidak memerlukan sistem operasi untuk membaca data",
+      "SSD selalu menggunakan koneksi Wi-Fi internal"
+    ],
+    "answer_index": 1,
+    "explanation": "SSD menyimpan data pada memori flash elektronik tanpa piringan berputar atau lengan pembaca mekanis seperti HDD, sehingga waktu aksesnya jauh lebih rendah."
+  },
+  {
+    "id": "hw-05",
+    "category": "Perangkat Keras & Arsitektur",
+    "difficulty": "Sulit",
+    "question": "Pada arsitektur CPU modern, fungsi utama dari Cache Memory (L1, L2, L3) adalah...",
+    "options": [
+      "Menyimpan file instalasi sistem operasi secara permanen",
+      "Menggantikan peran GPU dalam merender grafis 3D",
+      "Menyediakan memori berkecepatan sangat tinggi untuk menjembatani kecepatan CPU dan RAM",
+      "Mengatur tegangan listrik yang masuk ke motherboard"
+    ],
+    "answer_index": 2,
+    "explanation": "Cache memory berukuran kecil tetapi sangat cepat, berada dekat dengan inti CPU untuk menyimpan data/instruksi yang sering diakses agar CPU tidak menunggu RAM yang lebih lambat."
+  },
+  {
+    "id": "os-01",
+    "category": "Sistem Operasi & Berkas",
+    "difficulty": "Mudah",
+    "question": "Manakah di bawah ini yang merupakan fungsi utama dari Sistem Operasi (Operating System)?",
+    "options": [
+      "Mengelola sumber daya perangkat keras dan menyediakan antarmuka antara pengguna dan hardware",
+      "Menghasilkan sinyal Wi-Fi dari router ke perangkat lain",
+      "Mengubah kode Python menjadi sinyal listrik secara manual",
+      "Menyimpan cadangan baterai saat listrik padam"
+    ],
+    "answer_index": 0,
+    "explanation": "Sistem operasi bertindak sebagai perantara antara pengguna/aplikasi dan perangkat keras, mengatur CPU, memori, I/O, serta sistem berkas."
+  },
+  {
+    "id": "os-02",
+    "category": "Sistem Operasi & Berkas",
+    "difficulty": "Mudah",
+    "question": "Contoh sistem operasi yang bersifat open-source dan berbasis kernel Linux adalah...",
+    "options": [
+      "Windows 11",
+      "macOS Sequoia",
+      "Ubuntu",
+      "iOS"
+    ],
+    "answer_index": 2,
+    "explanation": "Ubuntu adalah distribusi Linux populer yang bersifat open-source, sedangkan Windows, macOS, dan iOS adalah sistem operasi proprietary."
+  },
+  {
+    "id": "os-03",
+    "category": "Sistem Operasi & Berkas",
+    "difficulty": "Menengah",
+    "question": "Bagian inti dari sistem operasi yang berjalan pada mode istimewa (privileged mode) untuk mengatur memori, proses, dan perangkat keras disebut...",
+    "options": [
+      "Shell",
+      "Kernel",
+      "Desktop Environment",
+      "Bootloader"
+    ],
+    "answer_index": 1,
+    "explanation": "Kernel adalah komponen inti sistem operasi yang memiliki kendali penuh atas hardware dan menjadwalkan proses serta manajemen memori."
+  },
+  {
+    "id": "os-04",
+    "category": "Sistem Operasi & Berkas",
+    "difficulty": "Menengah",
+    "question": "Apa keunggulan utama menggunakan antarmuka CLI (Command Line Interface) dibandingkan GUI untuk administrasi sistem?",
+    "options": [
+      "Selalu membutuhkan kartu grafis kelas atas",
+      "Lebih ringan, cepat untuk otomasi skrip, dan mudah dijalankan lewat koneksi jarak jauh (SSH)",
+      "Tidak memerlukan pemahaman perintah sama sekali",
+      "Hanya bisa dijalankan di sistem operasi Windows"
+    ],
+    "answer_index": 1,
+    "explanation": "CLI mengonsumsi sumber daya minimal, memungkinkan otomasi tugas berulang melalui skrip, dan sangat efisien untuk manajemen server jarak jauh."
+  },
+  {
+    "id": "os-05",
+    "category": "Sistem Operasi & Berkas",
+    "difficulty": "Sulit",
+    "question": "Dalam manajemen proses sistem operasi, kondisi di mana dua atau lebih proses saling menunggu sumber daya yang sedang dipegang oleh proses lainnya sehingga tidak ada yang bisa berjalan disebut...",
+    "options": [
+      "Multitasking",
+      "Context Switching",
+      "Deadlock",
+      "Paging"
+    ],
+    "answer_index": 2,
+    "explanation": "Deadlock terjadi ketika proses-proses terjebak dalam kondisi saling tunggu sumber daya secara siklik tanpa ada yang bisa melepaskan sumber dayanya."
+  },
+  {
+    "id": "net-01",
+    "category": "Jaringan Komputer & Internet",
+    "difficulty": "Mudah",
+    "question": "Protokol standar yang digunakan untuk mentransfer halaman web secara aman (terenkripsi) di internet adalah...",
+    "options": [
+      "FTP",
+      "HTTP",
+      "HTTPS",
+      "SMTP"
+    ],
+    "answer_index": 2,
+    "explanation": "HTTPS (Hypertext Transfer Protocol Secure) menggunakan enkripsi TLS/SSL untuk melindungi pertukaran data antara browser dan server web."
+  },
+  {
+    "id": "net-02",
+    "category": "Jaringan Komputer & Internet",
+    "difficulty": "Mudah",
+    "question": "Layanan jaringan yang berfungsi menerjemahkan nama domain (seperti google.com) menjadi alamat IP adalah...",
+    "options": [
+      "DHCP",
+      "DNS",
+      "NAT",
+      "VPN"
+    ],
+    "answer_index": 1,
+    "explanation": "DNS (Domain Name System) bertindak seperti buku telepon internet yang menerjemahkan nama domain yang mudah dibaca manusia menjadi alamat IP numerik."
+  },
+  {
+    "id": "net-03",
+    "category": "Jaringan Komputer & Internet",
+    "difficulty": "Menengah",
+    "question": "Perangkat jaringan yang bertugas meneruskan paket data antar-jaringan yang berbeda berdasarkan alamat IP adalah...",
+    "options": [
+      "Hub",
+      "Switch Layer 2",
+      "Router",
+      "Repeater"
+    ],
+    "answer_index": 2,
+    "explanation": "Router bekerja pada Layer 3 (Network Layer) model OSI dan menentukan jalur terbaik untuk meneruskan paket antar jaringan menggunakan alamat IP."
+  },
+  {
+    "id": "net-04",
+    "category": "Jaringan Komputer & Internet",
+    "difficulty": "Menengah",
+    "question": "Manakah alamat IP berikut yang merupakan alamat IPv4 privat (Private IP) sesuai standar RFC 1918?",
+    "options": [
+      "8.8.8.8",
+      "192.168.1.10",
+      "172.217.14.206",
+      "1.1.1.1"
+    ],
+    "answer_index": 1,
+    "explanation": "Rentang IPv4 privat menurut RFC 1918 meliputi 10.0.0.0/8, 172.16.0.0/12, dan 192.168.0.0/16. Jadi 192.168.1.10 adalah IP privat."
+  },
+  {
+    "id": "net-05",
+    "category": "Jaringan Komputer & Internet",
+    "difficulty": "Sulit",
+    "question": "Pada model referensi OSI 7 Layer, protokol TCP dan UDP beroperasi pada lapisan...",
+    "options": [
+      "Physical Layer (Layer 1)",
+      "Network Layer (Layer 3)",
+      "Transport Layer (Layer 4)",
+      "Application Layer (Layer 7)"
+    ],
+    "answer_index": 2,
+    "explanation": "TCP (Transmission Control Protocol) dan UDP (User Datagram Protocol) berada pada Transport Layer (Layer 4) yang menangani komunikasi end-to-end."
+  },
+  {
+    "id": "db-01",
+    "category": "Basis Data & Pemrograman",
+    "difficulty": "Mudah",
+    "question": "Dalam basis data relasional (SQL), kolom atau kombinasi kolom yang secara unik mengidentifikasi setiap baris dalam sebuah tabel disebut...",
+    "options": [
+      "Foreign Key",
+      "Primary Key",
+      "Index Key",
+      "View Key"
+    ],
+    "answer_index": 1,
+    "explanation": "Primary Key menjamin keunikan setiap record (baris) dalam tabel dan tidak boleh bernilai NULL."
+  },
+  {
+    "id": "db-02",
+    "category": "Basis Data & Pemrograman",
+    "difficulty": "Mudah",
+    "question": "Tipe data pemrograman yang hanya memiliki dua kemungkinan nilai, yaitu True atau False, adalah...",
+    "options": [
+      "Integer",
+      "String",
+      "Float",
+      "Boolean"
+    ],
+    "answer_index": 3,
+    "explanation": "Boolean adalah tipe data logika yang hanya merepresentasikan dua nilai kebenaran: True (benar) atau False (salah)."
+  },
+  {
+    "id": "db-03",
+    "category": "Basis Data & Pemrograman",
+    "difficulty": "Menengah",
+    "question": "Perintah SQL mana yang digunakan untuk mengambil data dari sebuah tabel berdasarkan kondisi tertentu?",
+    "options": [
+      "INSERT INTO ... VALUES",
+      "SELECT ... FROM ... WHERE",
+      "UPDATE ... SET",
+      "DROP TABLE"
+    ],
+    "answer_index": 1,
+    "explanation": "Klausa SELECT mengambil kolom, FROM menentukan tabel, dan WHERE menyaring baris sesuai kondisi yang diinginkan."
+  },
+  {
+    "id": "db-04",
+    "category": "Basis Data & Pemrograman",
+    "difficulty": "Menengah",
+    "question": "Dalam pengembangan perangkat lunak, fungsi utama dari sistem kontrol versi seperti Git adalah...",
+    "options": [
+      "Mengompresi ukuran gambar di halaman web",
+      "Melacak perubahan kode sumber, mempermudah kolaborasi tim, dan kembali ke versi sebelumnya",
+      "Menggantikan fungsi database server di produksi",
+      "Menghapus bug secara otomatis tanpa pengujian"
+    ],
+    "answer_index": 1,
+    "explanation": "Git mencatat riwayat perubahan kode (commit), memungkinkan percabangan (branching), penggabungan (merging), dan kolaborasi tim yang aman."
+  },
+  {
+    "id": "db-05",
+    "category": "Basis Data & Pemrograman",
+    "difficulty": "Sulit",
+    "question": "Mengapa REST API umumnya menggunakan format pertukaran data JSON dibandingkan XML pada aplikasi web modern?",
+    "options": [
+      "JSON tidak mendukung tipe data angka",
+      "JSON lebih ringkas, mudah dibaca manusia, dan dapat langsung diparse oleh JavaScript",
+      "XML tidak bisa dikirim melalui protokol HTTP",
+      "JSON otomatis mengenkripsi seluruh data tanpa HTTPS"
+    ],
+    "answer_index": 1,
+    "explanation": "JSON (JavaScript Object Notation) memiliki sintaks yang ringan dan ringkas dibandingkan tag XML yang verbose, sehingga mempercepat parsing dan menghemat bandwidth."
+  },
+  {
+    "id": "sec-01",
+    "category": "Keamanan Siber & Etika Digital",
+    "difficulty": "Mudah",
+    "question": "Upaya penipuan dengan menyamar sebagai pihak tepercaya melalui email atau situs palsu untuk mencuri kata sandi atau data sensitif disebut...",
+    "options": [
+      "Phishing",
+      "Defragmentasi",
+      "Overclocking",
+      "Virtualisasi"
+    ],
+    "answer_index": 0,
+    "explanation": "Phishing adalah teknik rekayasa sosial (social engineering) untuk mengelabui korban agar menyerahkan kredensial atau informasi rahasia."
+  },
+  {
+    "id": "sec-02",
+    "category": "Keamanan Siber & Etika Digital",
+    "difficulty": "Mudah",
+    "question": "Apa tujuan utama mengaktifkan 2FA / MFA (Multi-Factor Authentication) pada akun digital?",
+    "options": [
+      "Mempercepat koneksi internet saat login",
+      "Menambah lapisan verifikasi selain kata sandi agar akun tetap aman meski kata sandi bocor",
+      "Menghapus riwayat penelusuran secara otomatis",
+      "Mengizinkan banyak orang memakai satu akun tanpa batas"
+    ],
+    "answer_index": 1,
+    "explanation": "MFA menggabungkan minimal dua faktor (sesuatu yang diketahui seperti password, sesuatu yang dimiliki seperti kode OTP, atau biometrik) untuk memperkuat keamanan."
+  },
+  {
+    "id": "sec-03",
+    "category": "Keamanan Siber & Etika Digital",
+    "difficulty": "Menengah",
+    "question": "Tiga pilar utama keamanan informasi yang dikenal dengan istilah CIA Triad adalah...",
+    "options": [
+      "Control, Internet, Access",
+      "Confidentiality, Integrity, Availability",
+      "Cyber, Intelligence, Authentication",
+      "Cloud, Infrastructure, Automation"
+    ],
+    "answer_index": 1,
+    "explanation": "CIA Triad terdiri dari Confidentiality (kerahasiaan data), Integrity (keutuhan/keaslian data), dan Availability (ketersediaan sistem saat dibutuhkan)."
+  },
+  {
+    "id": "sec-04",
+    "category": "Keamanan Siber & Etika Digital",
+    "difficulty": "Menengah",
+    "question": "Jenis malware yang mengenkripsi seluruh file korban lalu meminta tebusan agar kunci dekripsi diberikan disebut...",
+    "options": [
+      "Adware",
+      "Ransomware",
+      "Keylogger",
+      "Cookie"
+    ],
+    "answer_index": 1,
+    "explanation": "Ransomware menyandera data atau sistem korban menggunakan enkripsi kuat dan menuntut pembayaran tebusan (ransom)."
+  },
+  {
+    "id": "sec-05",
+    "category": "Keamanan Siber & Etika Digital",
+    "difficulty": "Sulit",
+    "question": "Apa perbedaan mendasar antara Enkripsi (Encryption) dan Hashing dalam keamanan data?",
+    "options": [
+      "Enkripsi bersifat satu arah, sedangkan hashing bisa dikembalikan ke teks asli",
+      "Enkripsi bersifat dua arah (bisa didekripsi dengan kunci), sedangkan hashing bersifat satu arah untuk verifikasi integritas/password",
+      "Hashing hanya digunakan untuk gambar, sedangkan enkripsi hanya untuk teks",
+      "Keduanya sama persis dan hanya berbeda istilah"
+    ],
+    "answer_index": 1,
+    "explanation": "Enkripsi mengubah plaintext menjadi ciphertext yang dapat dikembalikan (dekripsi) dengan kunci yang tepat. Hashing menghasilkan sidik jari tetap (digest) yang tidak dirancang untuk dibalik."
+  }
+]
