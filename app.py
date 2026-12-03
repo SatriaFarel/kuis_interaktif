@@ -69,9 +69,9 @@ def main() -> None:
 
     is_running = st.session_state["quiz_status"] == "playing"
     config = render_sidebar_config(
+        all_questions=all_questions,
         categories=categories,
         difficulties=difficulties,
-        total_available=len(all_questions),
         is_quiz_running=is_running,
     )
     st.session_state["player_name"] = config.player_name

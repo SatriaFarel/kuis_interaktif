@@ -30,6 +30,48 @@
   {
     "id": "hw-03",
     "category": "Perangkat Keras & Arsitektur",
+    "difficulty": "Mudah",
+    "question": "Perangkat keras yang berfungsi mengubah arus listrik AC dari stopkontak menjadi arus DC bertegangan rendah untuk komponen komputer adalah...",
+    "options": [
+      "Motherboard",
+      "PSU (Power Supply Unit)",
+      "GPU (Graphics Processing Unit)",
+      "Heatsink"
+    ],
+    "answer_index": 1,
+    "explanation": "PSU menyuplai dan mengonversi daya listrik AC menjadi tegangan DC yang stabil (+12V, +5V, +3.3V) bagi motherboard dan perangkat lainnya."
+  },
+  {
+    "id": "hw-04",
+    "category": "Perangkat Keras & Arsitektur",
+    "difficulty": "Mudah",
+    "question": "Manakah yang termasuk perangkat input (masukan) pada sistem komputer?",
+    "options": [
+      "Monitor dan Printer",
+      "Speaker dan Proyektor",
+      "Keyboard dan Mouse",
+      "Plotter dan Headphone"
+    ],
+    "answer_index": 2,
+    "explanation": "Keyboard dan mouse mengirimkan sinyal masukan dari pengguna ke komputer, sedangkan monitor, printer, dan speaker adalah perangkat output."
+  },
+  {
+    "id": "hw-05",
+    "category": "Perangkat Keras & Arsitektur",
+    "difficulty": "Mudah",
+    "question": "Satuan terkecil dari data digital dalam komputer yang hanya bernilai 0 atau 1 disebut...",
+    "options": [
+      "Byte",
+      "Bit",
+      "Kilobyte",
+      "Word"
+    ],
+    "answer_index": 1,
+    "explanation": "Bit (binary digit) adalah unit informasi paling dasar (0 atau 1). Delapan bit membentuk 1 Byte."
+  },
+  {
+    "id": "hw-06",
+    "category": "Perangkat Keras & Arsitektur",
     "difficulty": "Menengah",
     "question": "Dalam sistem bilangan biner yang digunakan komputer, nilai desimal dari bilangan biner 10110 adalah...",
     "options": [
@@ -42,7 +84,7 @@
     "explanation": "10110 dalam biner = (1×16) + (0×8) + (1×4) + (1×2) + (0×1) = 16 + 0 + 4 + 2 + 0 = 22."
   },
   {
-    "id": "hw-04",
+    "id": "hw-07",
     "category": "Perangkat Keras & Arsitektur",
     "difficulty": "Menengah",
     "question": "Mengapa SSD (Solid State Drive) jauh lebih cepat dibandingkan HDD (Hard Disk Drive) konvensional?",
@@ -56,7 +98,49 @@
     "explanation": "SSD menyimpan data pada memori flash elektronik tanpa piringan berputar atau lengan pembaca mekanis seperti HDD, sehingga waktu aksesnya jauh lebih rendah."
   },
   {
-    "id": "hw-05",
+    "id": "hw-08",
+    "category": "Perangkat Keras & Arsitektur",
+    "difficulty": "Menengah",
+    "question": "Papan sirkuit utama yang menghubungkan CPU, RAM, penyimpanan, dan kartu ekspansi agar dapat saling berkomunikasi adalah...",
+    "options": [
+      "Motherboard",
+      "Chipset BIOS saja",
+      "Sound Card",
+      "Optical Drive"
+    ],
+    "answer_index": 0,
+    "explanation": "Motherboard (mainboard) menyediakan jalur bus data, slot memori, soket CPU, dan konektor I/O untuk seluruh komponen komputer."
+  },
+  {
+    "id": "hw-09",
+    "category": "Perangkat Keras & Arsitektur",
+    "difficulty": "Menengah",
+    "question": "Mengapa GPU (Graphics Processing Unit) sangat unggul untuk tugas rendering 3D dan pelatihan model AI dibandingkan CPU?",
+    "options": [
+      "GPU memiliki ribuan core kecil yang dirancang untuk pemrosesan paralel masif",
+      "GPU memiliki kapasitas penyimpanan permanen lebih besar dari SSD",
+      "GPU tidak membutuhkan daya listrik sama sekali",
+      "GPU hanya menjalankan satu instruksi per detik"
+    ],
+    "answer_index": 0,
+    "explanation": "CPU dioptimalkan untuk eksekusi sekuensial berkecepatan tinggi, sedangkan GPU memiliki ribuan inti paralel untuk menghitung operasi matriks dan piksel secara bersamaan."
+  },
+  {
+    "id": "hw-10",
+    "category": "Perangkat Keras & Arsitektur",
+    "difficulty": "Menengah",
+    "question": "Firmware yang pertama kali dijalankan saat komputer dinyalakan untuk melakukan pengecekan perangkat keras (POST) dan memuat sistem operasi adalah...",
+    "options": [
+      "BIOS / UEFI",
+      "Device Driver",
+      "Task Manager",
+      "Registry Editor"
+    ],
+    "answer_index": 0,
+    "explanation": "BIOS atau UEFI tersimpan di chip memori non-volatile pada motherboard dan bertugas menginisialisasi hardware sebelum menyerahkan kendali ke bootloader OS."
+  },
+  {
+    "id": "hw-11",
     "category": "Perangkat Keras & Arsitektur",
     "difficulty": "Sulit",
     "question": "Pada arsitektur CPU modern, fungsi utama dari Cache Memory (L1, L2, L3) adalah...",
@@ -68,6 +152,62 @@
     ],
     "answer_index": 2,
     "explanation": "Cache memory berukuran kecil tetapi sangat cepat, berada dekat dengan inti CPU untuk menyimpan data/instruksi yang sering diakses agar CPU tidak menunggu RAM yang lebih lambat."
+  },
+  {
+    "id": "hw-12",
+    "category": "Perangkat Keras & Arsitektur",
+    "difficulty": "Sulit",
+    "question": "Dalam siklus eksekusi instruksi CPU (Instruction Cycle), urutan tahapan yang benar adalah...",
+    "options": [
+      "Execute -> Fetch -> Decode",
+      "Fetch -> Decode -> Execute",
+      "Decode -> Execute -> Fetch",
+      "Store -> Fetch -> Compile"
+    ],
+    "answer_index": 1,
+    "explanation": "CPU mengambil instruksi dari memori (Fetch), menerjemahkan kode instruksi tersebut (Decode), lalu menjalankannya di ALU/unit terkait (Execute)."
+  },
+  {
+    "id": "hw-13",
+    "category": "Perangkat Keras & Arsitektur",
+    "difficulty": "Sulit",
+    "question": "Keunggulan utama SSD NVMe M.2 dibandingkan SSD SATA 2.5 inci terletak pada...",
+    "options": [
+      "Penggunaan jalur PCIe langsung ke CPU/chipset dengan antrean paralel jauh lebih banyak",
+      "Kapasitas maksimal SATA hanya 128 MB",
+      "NVMe menggunakan piringan optik laser",
+      "SATA tidak bisa digunakan sebagai drive sistem operasi"
+    ],
+    "answer_index": 0,
+    "explanation": "Protokol NVMe berjalan di atas bus PCI Express (PCIe) yang jauh lebih lebar dan mendukung hingga puluhan ribu antrean perintah paralel dibandingkan protokol AHCI pada SATA."
+  },
+  {
+    "id": "hw-14",
+    "category": "Perangkat Keras & Arsitektur",
+    "difficulty": "Sulit",
+    "question": "Pada arsitektur Von Neumann, ciri khas utamanya adalah...",
+    "options": [
+      "Data dan instruksi program disimpan di memori terpisah secara fisik",
+      "Data dan instruksi program berbagi ruang memori yang sama",
+      "Komputer tidak memerlukan unit kontrol",
+      "Pemrosesan dilakukan tanpa sistem bilangan biner"
+    ],
+    "answer_index": 1,
+    "explanation": "Arsitektur Von Neumann menyimpan instruksi program dan data dalam satu memori utama yang sama, berbeda dengan arsitektur Harvard yang memisahkan keduanya."
+  },
+  {
+    "id": "hw-15",
+    "category": "Perangkat Keras & Arsitektur",
+    "difficulty": "Sulit",
+    "question": "Mengapa penggunaan konfigurasi RAM Dual-Channel dapat meningkatkan performa sistem dibandingkan Single-Channel dengan kapasitas total yang sama?",
+    "options": [
+      "Menggandakan lebar jalur transfer data (bandwidth) antara kontroler memori dan RAM",
+      "Mengubah RAM menjadi penyimpanan permanen",
+      "Menonaktifkan kebutuhan terhadap cache L1 pada CPU",
+      "Meningkatkan resolusi layar secara otomatis"
+    ],
+    "answer_index": 0,
+    "explanation": "Dual-Channel memungkinkan pengontrol memori mengakses dua keping RAM secara paralel melalui dua kanal 64-bit, sehingga bandwidth teoretisnya menjadi dua kali lipat."
   },
   {
     "id": "os-01",
@@ -100,6 +240,48 @@
   {
     "id": "os-03",
     "category": "Sistem Operasi & Berkas",
+    "difficulty": "Mudah",
+    "question": "Program kecil yang bertugas menjembatani sistem operasi agar dapat mengenali dan mengendalikan perangkat keras tertentu (seperti printer atau kartu grafis) disebut...",
+    "options": [
+      "Browser",
+      "Device Driver",
+      "Compiler",
+      "Spreadsheet"
+    ],
+    "answer_index": 1,
+    "explanation": "Device driver menerjemahkan perintah umum dari sistem operasi menjadi instruksi spesifik yang dimengerti oleh perangkat keras tertentu."
+  },
+  {
+    "id": "os-04",
+    "category": "Sistem Operasi & Berkas",
+    "difficulty": "Mudah",
+    "question": "Perintah dasar pada terminal Linux/macOS untuk melihat daftar file dan folder di direktori saat ini adalah...",
+    "options": [
+      "cd",
+      "ls",
+      "rm",
+      "mkdir"
+    ],
+    "answer_index": 1,
+    "explanation": "Perintah 'ls' (list) menampilkan isi direktori. 'cd' untuk berpindah direktori, 'rm' untuk menghapus, dan 'mkdir' untuk membuat folder baru."
+  },
+  {
+    "id": "os-05",
+    "category": "Sistem Operasi & Berkas",
+    "difficulty": "Mudah",
+    "question": "Kemampuan sistem operasi untuk menjalankan beberapa aplikasi secara bersamaan seolah-olah paralel pada satu komputer disebut...",
+    "options": [
+      "Multitasking",
+      "Formatting",
+      "Defragmenting",
+      "Booting"
+    ],
+    "answer_index": 0,
+    "explanation": "Multitasking memungkinkan CPU berpindah antar proses dengan sangat cepat sehingga pengguna dapat membuka browser, pemutar musik, dan editor teks bersamaan."
+  },
+  {
+    "id": "os-06",
+    "category": "Sistem Operasi & Berkas",
     "difficulty": "Menengah",
     "question": "Bagian inti dari sistem operasi yang berjalan pada mode istimewa (privileged mode) untuk mengatur memori, proses, dan perangkat keras disebut...",
     "options": [
@@ -112,7 +294,7 @@
     "explanation": "Kernel adalah komponen inti sistem operasi yang memiliki kendali penuh atas hardware dan menjadwalkan proses serta manajemen memori."
   },
   {
-    "id": "os-04",
+    "id": "os-07",
     "category": "Sistem Operasi & Berkas",
     "difficulty": "Menengah",
     "question": "Apa keunggulan utama menggunakan antarmuka CLI (Command Line Interface) dibandingkan GUI untuk administrasi sistem?",
@@ -126,7 +308,49 @@
     "explanation": "CLI mengonsumsi sumber daya minimal, memungkinkan otomasi tugas berulang melalui skrip, dan sangat efisien untuk manajemen server jarak jauh."
   },
   {
-    "id": "os-05",
+    "id": "os-08",
+    "category": "Sistem Operasi & Berkas",
+    "difficulty": "Menengah",
+    "question": "Sistem berkas (file system) bawaan yang paling umum digunakan oleh sistem operasi Windows modern untuk drive internal adalah...",
+    "options": [
+      "ext4",
+      "APFS",
+      "NTFS",
+      "FAT12"
+    ],
+    "answer_index": 2,
+    "explanation": "NTFS (New Technology File System) mendukung file berukuran besar, izin akses (permissions), dan journaling di Windows. ext4 dipakai di Linux dan APFS di macOS."
+  },
+  {
+    "id": "os-09",
+    "category": "Sistem Operasi & Berkas",
+    "difficulty": "Menengah",
+    "question": "Apa fungsi dari Virtual Memory (seperti Page File di Windows atau Swap di Linux)?",
+    "options": [
+      "Mempercepat koneksi internet browser",
+      "Menggunakan sebagian ruang penyimpanan (SSD/HDD) sebagai perluasan sementara saat RAM penuh",
+      "Menghapus file sampah secara otomatis setiap jam",
+      "Menggandakan jumlah core fisik pada CPU"
+    ],
+    "answer_index": 1,
+    "explanation": "Virtual memory memindahkan halaman memori yang jarang dipakai dari RAM ke disk agar sistem tetap dapat menjalankan aplikasi meski kapasitas RAM fisik terbatas."
+  },
+  {
+    "id": "os-10",
+    "category": "Sistem Operasi & Berkas",
+    "difficulty": "Menengah",
+    "question": "Dalam izin akses file Linux, arti dari angka izin `chmod 755` untuk pemilik (owner), grup, dan lainnya (others) adalah...",
+    "options": [
+      "Pemilik bisa baca/tulis/eksekusi; grup dan lainnya hanya bisa baca dan eksekusi",
+      "Semua pengguna bisa mengedit dan menghapus file tersebut",
+      "Hanya grup yang bisa membaca file",
+      "File tidak bisa dieksekusi oleh siapa pun"
+    ],
+    "answer_index": 0,
+    "explanation": "Angka 7 (4+2+1) berarti read+write+execute untuk pemilik, sedangkan 5 (4+0+1) berarti read+execute untuk grup dan pengguna lain."
+  },
+  {
+    "id": "os-11",
     "category": "Sistem Operasi & Berkas",
     "difficulty": "Sulit",
     "question": "Dalam manajemen proses sistem operasi, kondisi di mana dua atau lebih proses saling menunggu sumber daya yang sedang dipegang oleh proses lainnya sehingga tidak ada yang bisa berjalan disebut...",
@@ -138,6 +362,62 @@
     ],
     "answer_index": 2,
     "explanation": "Deadlock terjadi ketika proses-proses terjebak dalam kondisi saling tunggu sumber daya secara siklik tanpa ada yang bisa melepaskan sumber dayanya."
+  },
+  {
+    "id": "os-12",
+    "category": "Sistem Operasi & Berkas",
+    "difficulty": "Sulit",
+    "question": "Mekanisme ketika CPU menyimpan status proses yang sedang berjalan lalu memuat status proses lain agar multitasking terjadi disebut...",
+    "options": [
+      "Context Switching",
+      "Thrashing",
+      "Spooling",
+      "Fragmentation"
+    ],
+    "answer_index": 0,
+    "explanation": "Context switching menyimpan nilai register dan program counter proses lama ke PCB (Process Control Block) dan memulihkan konteks proses berikutnya."
+  },
+  {
+    "id": "os-13",
+    "category": "Sistem Operasi & Berkas",
+    "difficulty": "Sulit",
+    "question": "Perbedaan utama antara Virtual Machine (VM) dan Container (seperti Docker) adalah...",
+    "options": [
+      "Container menjalankan OS tamu lengkap dengan kernel sendiri, sedangkan VM berbagi kernel host",
+      "VM memvirtualisasikan hardware lengkap termasuk OS tamu, sedangkan Container berbagi kernel OS host sehingga lebih ringan",
+      "Container tidak bisa berjalan di Linux",
+      "VM tidak membutuhkan RAM sama sekali"
+    ],
+    "answer_index": 1,
+    "explanation": "VM memakai hypervisor untuk menjalankan OS terpisah yang berat, sedangkan Container mengisolasi proses di ruang pengguna (user space) sambil berbagi kernel OS host."
+  },
+  {
+    "id": "os-14",
+    "category": "Sistem Operasi & Berkas",
+    "difficulty": "Sulit",
+    "question": "Kondisi ketika sistem menghabiskan lebih banyak waktu untuk memindahkan halaman memori antara RAM dan disk (swapping) daripada mengeksekusi instruksi disebut...",
+    "options": [
+      "Pipelining",
+      "Thrashing",
+      "Overclocking",
+      "Caching"
+    ],
+    "answer_index": 1,
+    "explanation": "Thrashing terjadi ketika RAM terlalu penuh sehingga OS terus-menerus melakukan page fault dan swap, membuat performa komputer turun drastis."
+  },
+  {
+    "id": "os-15",
+    "category": "Sistem Operasi & Berkas",
+    "difficulty": "Sulit",
+    "question": "Apa perbedaan utama antara Process dan Thread dalam sistem operasi?",
+    "options": [
+      "Process memiliki ruang alamat memori terisolasi, sedangkan beberapa Thread dalam satu Process berbagi ruang memori yang sama",
+      "Thread tidak bisa berjalan di CPU multi-core",
+      "Process selalu lebih ringan dan cepat dibuat daripada Thread",
+      "Thread hanya ada di sistem operasi macOS"
+    ],
+    "answer_index": 0,
+    "explanation": "Setiap process terisolasi memorinya oleh OS, sementara thread adalah unit eksekusi ringan di dalam process yang berbagi heap dan sumber daya milik process induknya."
   },
   {
     "id": "net-01",
@@ -170,6 +450,48 @@
   {
     "id": "net-03",
     "category": "Jaringan Komputer & Internet",
+    "difficulty": "Mudah",
+    "question": "Perintah jaringan yang paling umum digunakan untuk menguji apakah suatu host atau server dapat dijangkau dan mengukur waktu respons (latency) adalah...",
+    "options": [
+      "ping",
+      "mkdir",
+      "chmod",
+      "grep"
+    ],
+    "answer_index": 0,
+    "explanation": "Perintah 'ping' mengirimkan paket ICMP Echo Request ke target untuk mengecek konektivitas dan waktu pulang-pergi (round-trip time)."
+  },
+  {
+    "id": "net-04",
+    "category": "Jaringan Komputer & Internet",
+    "difficulty": "Mudah",
+    "question": "Alamat fisik unik yang tertanam secara permanen pada kartu jaringan (NIC) oleh produsen perangkat keras disebut...",
+    "options": [
+      "IP Address",
+      "MAC Address",
+      "Port Number",
+      "URL"
+    ],
+    "answer_index": 1,
+    "explanation": "MAC (Media Access Control) Address adalah pengenal unik 48-bit pada antarmuka jaringan yang bekerja pada lapisan Data Link."
+  },
+  {
+    "id": "net-05",
+    "category": "Jaringan Komputer & Internet",
+    "difficulty": "Mudah",
+    "question": "Jenis jaringan komputer yang mencakup area geografis kecil seperti satu rumah, kantor, atau laboratorium sekolah disebut...",
+    "options": [
+      "WAN (Wide Area Network)",
+      "MAN (Metropolitan Area Network)",
+      "LAN (Local Area Network)",
+      "PAN (Personal Area Network) lintas benua"
+    ],
+    "answer_index": 2,
+    "explanation": "LAN menghubungkan perangkat dalam satu lokasi lokal yang terbatas seperti gedung kantor, rumah, atau ruang kelas."
+  },
+  {
+    "id": "net-06",
+    "category": "Jaringan Komputer & Internet",
     "difficulty": "Menengah",
     "question": "Perangkat jaringan yang bertugas meneruskan paket data antar-jaringan yang berbeda berdasarkan alamat IP adalah...",
     "options": [
@@ -182,7 +504,7 @@
     "explanation": "Router bekerja pada Layer 3 (Network Layer) model OSI dan menentukan jalur terbaik untuk meneruskan paket antar jaringan menggunakan alamat IP."
   },
   {
-    "id": "net-04",
+    "id": "net-07",
     "category": "Jaringan Komputer & Internet",
     "difficulty": "Menengah",
     "question": "Manakah alamat IP berikut yang merupakan alamat IPv4 privat (Private IP) sesuai standar RFC 1918?",
@@ -196,7 +518,49 @@
     "explanation": "Rentang IPv4 privat menurut RFC 1918 meliputi 10.0.0.0/8, 172.16.0.0/12, dan 192.168.0.0/16. Jadi 192.168.1.10 adalah IP privat."
   },
   {
-    "id": "net-05",
+    "id": "net-08",
+    "category": "Jaringan Komputer & Internet",
+    "difficulty": "Menengah",
+    "question": "Protokol yang secara otomatis memberikan alamat IP, subnet mask, dan default gateway kepada perangkat saat terhubung ke jaringan adalah...",
+    "options": [
+      "DHCP",
+      "SSH",
+      "FTP",
+      "SNMP"
+    ],
+    "answer_index": 0,
+    "explanation": "DHCP (Dynamic Host Configuration Protocol) mengotomatiskan konfigurasi IP agar pengguna tidak perlu mengisi alamat IP secara manual."
+  },
+  {
+    "id": "net-09",
+    "category": "Jaringan Komputer & Internet",
+    "difficulty": "Menengah",
+    "question": "Nomor port standar (well-known port) untuk protokol HTTP dan HTTPS secara berturut-turut adalah...",
+    "options": [
+      "21 dan 22",
+      "25 dan 110",
+      "80 dan 443",
+      "3306 dan 5432"
+    ],
+    "answer_index": 2,
+    "explanation": "HTTP secara default berjalan pada port 80, sedangkan HTTPS berjalan pada port 443."
+  },
+  {
+    "id": "net-10",
+    "category": "Jaringan Komputer & Internet",
+    "difficulty": "Menengah",
+    "question": "Fungsi utama teknologi NAT (Network Address Translation) pada router rumah/kantor adalah...",
+    "options": [
+      "Mengubah kabel LAN menjadi sinyal Bluetooth",
+      "Memungkinkan banyak perangkat ber-IP privat berbagi satu alamat IP publik untuk mengakses internet",
+      "Memblokir seluruh lalu lintas HTTPS",
+      "Menyimpan cadangan website di dalam router"
+    ],
+    "answer_index": 1,
+    "explanation": "NAT menerjemahkan alamat IP privat jaringan lokal ke alamat IP publik router saat paket keluar ke internet, menghemat penggunaan alamat IPv4 publik."
+  },
+  {
+    "id": "net-11",
     "category": "Jaringan Komputer & Internet",
     "difficulty": "Sulit",
     "question": "Pada model referensi OSI 7 Layer, protokol TCP dan UDP beroperasi pada lapisan...",
@@ -208,6 +572,62 @@
     ],
     "answer_index": 2,
     "explanation": "TCP (Transmission Control Protocol) dan UDP (User Datagram Protocol) berada pada Transport Layer (Layer 4) yang menangani komunikasi end-to-end."
+  },
+  {
+    "id": "net-12",
+    "category": "Jaringan Komputer & Internet",
+    "difficulty": "Sulit",
+    "question": "Mengapa streaming video langsung (live streaming) dan game online real-time sering memilih UDP dibanding TCP?",
+    "options": [
+      "UDP menjamin setiap paket yang hilang dikirim ulang tanpa jeda",
+      "UDP memiliki overhead lebih kecil dan latensi lebih rendah karena tidak melakukan handshake serta pengiriman ulang yang menunda frame terbaru",
+      "TCP tidak bisa mengirimkan data berukuran besar",
+      "UDP otomatis mengenkripsi video dengan AES-256"
+    ],
+    "answer_index": 1,
+    "explanation": "UDP bersifat connectionless dan cepat; dalam aplikasi real-time, keterlambatan menunggu paket lama yang hilang lebih mengganggu daripada kehilangan sedikit frame."
+  },
+  {
+    "id": "net-13",
+    "category": "Jaringan Komputer & Internet",
+    "difficulty": "Sulit",
+    "question": "Dalam jaringan IPv4 dengan notasi CIDR `192.168.10.0/26`, berapa jumlah total alamat IP host yang dapat digunakan?",
+    "options": [
+      "30",
+      "62",
+      "126",
+      "254"
+    ],
+    "answer_index": 1,
+    "explanation": "Prefix /26 menyisakan 6 bit untuk host (32 - 26 = 6). Total alamat adalah 2^6 = 64, dikurangi 2 (alamat network dan broadcast) = 62 host valid."
+  },
+  {
+    "id": "net-14",
+    "category": "Jaringan Komputer & Internet",
+    "difficulty": "Sulit",
+    "question": "Tahapan pembentukan koneksi pada protokol TCP yang dikenal dengan istilah Three-Way Handshake memiliki urutan...",
+    "options": [
+      "ACK -> SYN -> FIN",
+      "SYN -> SYN-ACK -> ACK",
+      "GET -> POST -> OK",
+      "PING -> PONG -> ACK"
+    ],
+    "answer_index": 1,
+    "explanation": "Klien mengirim SYN, server membalas SYN-ACK, lalu klien mengonfirmasi dengan ACK sebelum transfer data dimulai."
+  },
+  {
+    "id": "net-15",
+    "category": "Jaringan Komputer & Internet",
+    "difficulty": "Sulit",
+    "question": "Mengapa alamat IPv6 memiliki panjang 128-bit dibandingkan IPv4 yang hanya 32-bit?",
+    "options": [
+      "Untuk mengatasi kelangkaan alamat IPv4 dan menyediakan ruang alamat yang jauh lebih besar",
+      "Agar kecepatan kabel fiber optik meningkat 4 kali lipat",
+      "Supaya router tidak perlu lagi menggunakan tabel routing",
+      "Karena IPv4 hanya mendukung jaringan nirkabel"
+    ],
+    "answer_index": 0,
+    "explanation": "IPv4 hanya menyediakan sekitar 4,3 miliar alamat yang kini sudah habis; IPv6 dengan 128-bit menyediakan sekitar 3,4 × 10^38 alamat."
   },
   {
     "id": "db-01",
@@ -240,6 +660,48 @@
   {
     "id": "db-03",
     "category": "Basis Data & Pemrograman",
+    "difficulty": "Mudah",
+    "question": "Struktur kontrol dalam pemrograman yang digunakan untuk menjalankan blok kode secara berulang selama suatu kondisi terpenuhi disebut...",
+    "options": [
+      "Loop / Perulangan",
+      "Variable Assignment",
+      "Comment",
+      "Import"
+    ],
+    "answer_index": 0,
+    "explanation": "Perulangan (seperti for dan while) mengeksekusi blok kode berulang kali tanpa harus menulis kode yang sama berulang-ulang."
+  },
+  {
+    "id": "db-04",
+    "category": "Basis Data & Pemrograman",
+    "difficulty": "Mudah",
+    "question": "Manakah contoh sistem manajemen basis data relasional (RDBMS) yang menggunakan bahasa SQL?",
+    "options": [
+      "PostgreSQL dan MySQL",
+      "HTML dan CSS",
+      "Photoshop dan Figma",
+      "Nginx dan Apache"
+    ],
+    "answer_index": 0,
+    "explanation": "PostgreSQL dan MySQL adalah RDBMS populer yang menyimpan data dalam tabel terstruktur dan dikelola menggunakan SQL."
+  },
+  {
+    "id": "db-05",
+    "category": "Basis Data & Pemrograman",
+    "difficulty": "Mudah",
+    "question": "Langkah sistematis dan logis yang disusun secara terurut untuk menyelesaikan suatu masalah dalam pemrograman disebut...",
+    "options": [
+      "Algoritma",
+      "Syntax Error",
+      "Firewall",
+      "Hardware"
+    ],
+    "answer_index": 0,
+    "explanation": "Algoritma adalah urutan langkah terdefinisi dengan jelas untuk memproses input menjadi output yang diinginkan."
+  },
+  {
+    "id": "db-06",
+    "category": "Basis Data & Pemrograman",
     "difficulty": "Menengah",
     "question": "Perintah SQL mana yang digunakan untuk mengambil data dari sebuah tabel berdasarkan kondisi tertentu?",
     "options": [
@@ -252,7 +714,7 @@
     "explanation": "Klausa SELECT mengambil kolom, FROM menentukan tabel, dan WHERE menyaring baris sesuai kondisi yang diinginkan."
   },
   {
-    "id": "db-04",
+    "id": "db-07",
     "category": "Basis Data & Pemrograman",
     "difficulty": "Menengah",
     "question": "Dalam pengembangan perangkat lunak, fungsi utama dari sistem kontrol versi seperti Git adalah...",
@@ -266,7 +728,49 @@
     "explanation": "Git mencatat riwayat perubahan kode (commit), memungkinkan percabangan (branching), penggabungan (merging), dan kolaborasi tim yang aman."
   },
   {
-    "id": "db-05",
+    "id": "db-08",
+    "category": "Basis Data & Pemrograman",
+    "difficulty": "Menengah",
+    "question": "Dalam basis data relasional, kolom pada suatu tabel yang merujuk ke Primary Key di tabel lain untuk membentuk relasi disebut...",
+    "options": [
+      "Foreign Key",
+      "Unique Constraint",
+      "Auto Increment",
+      "Trigger"
+    ],
+    "answer_index": 0,
+    "explanation": "Foreign Key menjaga integritas referensial antar tabel dengan memastikan nilai pada kolom tersebut cocok dengan Primary Key di tabel referensi."
+  },
+  {
+    "id": "db-09",
+    "category": "Basis Data & Pemrograman",
+    "difficulty": "Menengah",
+    "question": "Perbedaan utama antara bahasa pemrograman yang dikompilasi (Compiled, seperti C++/Go) dan diinterpretasikan (Interpreted, seperti Python) adalah...",
+    "options": [
+      "Bahasa compiled diterjemahkan ke kode mesin terlebih dahulu sebelum dijalankan, sedangkan interpreted dieksekusi baris demi baris oleh interpreter",
+      "Bahasa interpreted tidak bisa membuat aplikasi web",
+      "Bahasa compiled tidak memerlukan memori RAM",
+      "Keduanya selalu menghasilkan file .exe"
+    ],
+    "answer_index": 0,
+    "explanation": "Compiler menerjemahkan seluruh kode sumber menjadi executable biner sebelum dijalankan, sedangkan interpreter membaca dan menjalankan kode secara langsung saat runtime."
+  },
+  {
+    "id": "db-10",
+    "category": "Basis Data & Pemrograman",
+    "difficulty": "Menengah",
+    "question": "Kapan penggunaan database NoSQL (seperti MongoDB) biasanya lebih cocok dibandingkan database SQL tradisional?",
+    "options": [
+      "Saat struktur data sering berubah (skema fleksibel) dan membutuhkan skalabilitas horizontal tinggi pada data semi-terstruktur",
+      "Saat sistem sama sekali tidak memiliki koneksi jaringan",
+      "Saat seluruh data hanya berupa satu angka statis",
+      "Saat ingin menggantikan fungsi compiler Python"
+    ],
+    "answer_index": 0,
+    "explanation": "NoSQL unggul untuk data tidak terstruktur atau semi-terstruktur (misalnya dokumen JSON) dan arsitektur terdistribusi yang membutuhkan fleksibilitas skema."
+  },
+  {
+    "id": "db-11",
     "category": "Basis Data & Pemrograman",
     "difficulty": "Sulit",
     "question": "Mengapa REST API umumnya menggunakan format pertukaran data JSON dibandingkan XML pada aplikasi web modern?",
@@ -278,6 +782,62 @@
     ],
     "answer_index": 1,
     "explanation": "JSON (JavaScript Object Notation) memiliki sintaks yang ringan dan ringkas dibandingkan tag XML yang verbose, sehingga mempercepat parsing dan menghemat bandwidth."
+  },
+  {
+    "id": "db-12",
+    "category": "Basis Data & Pemrograman",
+    "difficulty": "Sulit",
+    "question": "Tujuan utama melakukan Normalisasi pada perancangan tabel basis data relasional adalah...",
+    "options": [
+      "Menghapus seluruh Primary Key di database",
+      "Mengurangi duplikasi data (redundansi) dan mencegah anomali saat insert, update, maupun delete",
+      "Membuat semua kolom digabung ke dalam satu tabel raksasa",
+      "Mengubah database menjadi file teks biasa"
+    ],
+    "answer_index": 1,
+    "explanation": "Normalisasi (1NF, 2NF, 3NF, dst.) memecah tabel secara terstruktur agar tidak ada data berulang yang menyebabkan inkonsistensi saat data diubah."
+  },
+  {
+    "id": "db-13",
+    "category": "Basis Data & Pemrograman",
+    "difficulty": "Sulit",
+    "question": "Apa tujuan menambahkan Index pada kolom yang sering dipakai dalam klausa WHERE di database?",
+    "options": [
+      "Mempercepat operasi pencarian/pembacaan data tanpa harus memindai seluruh baris tabel (full table scan)",
+      "Mengurangi ukuran total penyimpanan menjadi nol",
+      "Menghapus data duplikat secara acak",
+      "Mengenkripsi isi kolom agar tidak bisa dibaca admin"
+    ],
+    "answer_index": 0,
+    "explanation": "Index membangun struktur data tambahan (seperti B-Tree) sehingga pencarian baris jauh lebih cepat, meski sedikit menambah beban saat penulisan data."
+  },
+  {
+    "id": "db-14",
+    "category": "Basis Data & Pemrograman",
+    "difficulty": "Sulit",
+    "question": "Dalam manajemen transaksi basis data relasional, singkatan ACID merujuk pada sifat...",
+    "options": [
+      "Atomicity, Consistency, Isolation, Durability",
+      "Access, Control, Integrity, Data",
+      "Asynchronous, Concurrent, Indexed, Distributed",
+      "Authentication, Compression, Integration, Deployment"
+    ],
+    "answer_index": 0,
+    "explanation": "ACID menjamin transaksi database berlangsung andal: tuntas seluruhnya atau batal seluruhnya (Atomicity), menjaga aturan data (Consistency), terisolasi (Isolation), dan tersimpan permanen (Durability)."
+  },
+  {
+    "id": "db-15",
+    "category": "Basis Data & Pemrograman",
+    "difficulty": "Sulit",
+    "question": "Kompleksitas waktu Big-O dari algoritma pencarian biner (Binary Search) pada array terurut berukuran N adalah...",
+    "options": [
+      "O(1)",
+      "O(log N)",
+      "O(N)",
+      "O(N^2)"
+    ],
+    "answer_index": 1,
+    "explanation": "Binary Search membagi ruang pencarian menjadi setengah di setiap langkah, sehingga kompleksitas waktunya adalah logaritmik O(log N)."
   },
   {
     "id": "sec-01",
@@ -310,6 +870,48 @@
   {
     "id": "sec-03",
     "category": "Keamanan Siber & Etika Digital",
+    "difficulty": "Mudah",
+    "question": "Perangkat atau perangkat lunak yang bertugas menyaring dan mengawasi lalu lintas jaringan masuk dan keluar berdasarkan aturan keamanan disebut...",
+    "options": [
+      "Firewall",
+      "Compiler",
+      "Spreadsheet",
+      "Defragmenter"
+    ],
+    "answer_index": 0,
+    "explanation": "Firewall bertindak sebagai penghalang keamanan antara jaringan internal tepercaya dan jaringan eksternal seperti internet."
+  },
+  {
+    "id": "sec-04",
+    "category": "Keamanan Siber & Etika Digital",
+    "difficulty": "Mudah",
+    "question": "Praktik terbaik dalam membuat dan mengelola kata sandi akun yang aman adalah...",
+    "options": [
+      "Memakai tanggal lahir yang sama untuk semua akun",
+      "Membuat kata sandi panjang, unik untuk tiap layanan, dan menyimpannya di Password Manager",
+      "Menulis kata sandi di status media sosial",
+      "Menggunakan kata '123456' agar mudah diingat"
+    ],
+    "answer_index": 1,
+    "explanation": "Kata sandi yang panjang dan unik mencegah serangan credential stuffing jika salah satu situs mengalami kebocoran data."
+  },
+  {
+    "id": "sec-05",
+    "category": "Keamanan Siber & Etika Digital",
+    "difficulty": "Mudah",
+    "question": "Dalam etika digital, tindakan menggunakan karya, kode, atau tulisan orang lain tanpa izin maupun atribusi yang semestinya disebut...",
+    "options": [
+      "Plagiarisme",
+      "Enkripsi",
+      "Backup",
+      "Open-Source Collaboration"
+    ],
+    "answer_index": 0,
+    "explanation": "Menghormati hak cipta dan mencantumkan atribusi atau mematuhi lisensi perangkat lunak adalah bagian penting dari etika digital."
+  },
+  {
+    "id": "sec-06",
+    "category": "Keamanan Siber & Etika Digital",
     "difficulty": "Menengah",
     "question": "Tiga pilar utama keamanan informasi yang dikenal dengan istilah CIA Triad adalah...",
     "options": [
@@ -322,7 +924,7 @@
     "explanation": "CIA Triad terdiri dari Confidentiality (kerahasiaan data), Integrity (keutuhan/keaslian data), dan Availability (ketersediaan sistem saat dibutuhkan)."
   },
   {
-    "id": "sec-04",
+    "id": "sec-07",
     "category": "Keamanan Siber & Etika Digital",
     "difficulty": "Menengah",
     "question": "Jenis malware yang mengenkripsi seluruh file korban lalu meminta tebusan agar kunci dekripsi diberikan disebut...",
@@ -336,7 +938,49 @@
     "explanation": "Ransomware menyandera data atau sistem korban menggunakan enkripsi kuat dan menuntut pembayaran tebusan (ransom)."
   },
   {
-    "id": "sec-05",
+    "id": "sec-08",
+    "category": "Keamanan Siber & Etika Digital",
+    "difficulty": "Menengah",
+    "question": "Apa tujuan utama dari teknologi VPN (Virtual Private Network) saat digunakan di jaringan Wi-Fi publik?",
+    "options": [
+      "Membuat terowongan terenkripsi agar lalu lintas data tidak mudah disadap di jaringan lokal",
+      "Meningkatkan kapasitas RAM perangkat",
+      "Menghapus virus yang sudah ada di hard disk",
+      "Menjamin komputer kebal terhadap phishing"
+    ],
+    "answer_index": 0,
+    "explanation": "VPN mengenkripsi koneksi antara perangkat pengguna dan server VPN sehingga pihak lain di Wi-Fi publik tidak bisa mengintip paket data mentah."
+  },
+  {
+    "id": "sec-09",
+    "category": "Keamanan Siber & Etika Digital",
+    "difficulty": "Menengah",
+    "question": "Prinsip keamanan 'Least Privilege' (Hak Akses Minimal) berarti...",
+    "options": [
+      "Setiap pengguna diberikan hak akses administrator penuh",
+      "Pengguna atau program hanya diberi hak akses seminimal mungkin yang benar-benar diperlukan untuk tugasnya",
+      "Semua file dibagikan ke publik tanpa kata sandi",
+      "Hanya satu orang yang boleh menyalakan server"
+    ],
+    "answer_index": 1,
+    "explanation": "Prinsip Least Privilege membatasi dampak kerusakan jika akun pengguna atau proses aplikasi berhasil diretas."
+  },
+  {
+    "id": "sec-10",
+    "category": "Keamanan Siber & Etika Digital",
+    "difficulty": "Menengah",
+    "question": "Serangan siber yang membanjiri server dengan ribuan atau jutaan permintaan palsu secara bersamaan agar layanan tidak dapat diakses pengguna sah disebut...",
+    "options": [
+      "DDoS (Distributed Denial of Service)",
+      "SQL Injection",
+      "Brute Force Password",
+      "Keylogging"
+    ],
+    "answer_index": 0,
+    "explanation": "Serangan DDoS memanfaatkan banyak perangkat (botnet) untuk menghabiskan sumber daya server atau bandwidth sehingga pilar Availability terganggu."
+  },
+  {
+    "id": "sec-11",
     "category": "Keamanan Siber & Etika Digital",
     "difficulty": "Sulit",
     "question": "Apa perbedaan mendasar antara Enkripsi (Encryption) dan Hashing dalam keamanan data?",
@@ -348,5 +992,61 @@
     ],
     "answer_index": 1,
     "explanation": "Enkripsi mengubah plaintext menjadi ciphertext yang dapat dikembalikan (dekripsi) dengan kunci yang tepat. Hashing menghasilkan sidik jari tetap (digest) yang tidak dirancang untuk dibalik."
+  },
+  {
+    "id": "sec-12",
+    "category": "Keamanan Siber & Etika Digital",
+    "difficulty": "Sulit",
+    "question": "Cara paling efektif di level kode untuk mencegah kerentanan SQL Injection pada aplikasi web adalah...",
+    "options": [
+      "Menyembunyikan kotak input dari halaman HTML",
+      "Menggunakan Parameterized Queries / Prepared Statements alih-alih menggabungkan string input langsung ke query SQL",
+      "Menonaktifkan seluruh database setiap malam",
+      "Mengubah port database dari 3306 ke 3307"
+    ],
+    "answer_index": 1,
+    "explanation": "Prepared statements memisahkan struktur perintah SQL dari data input pengguna sehingga input berbahaya tidak pernah dieksekusi sebagai perintah SQL."
+  },
+  {
+    "id": "sec-13",
+    "category": "Keamanan Siber & Etika Digital",
+    "difficulty": "Sulit",
+    "question": "Pada kriptografi asimetris (Public-Key Cryptography), ketika pengirim ingin mengenkripsi pesan rahasia agar hanya penerima tertentu yang bisa membacanya, kunci apa yang digunakan untuk mengenkripsi?",
+    "options": [
+      "Public Key milik penerima",
+      "Private Key milik penerima",
+      "Public Key milik pengirim",
+      "Password Wi-Fi pengirim"
+    ],
+    "answer_index": 0,
+    "explanation": "Pesan dienkripsi menggunakan Public Key penerima, sehingga hanya Private Key milik penerima tersebut yang dapat mendekripsinya."
+  },
+  {
+    "id": "sec-14",
+    "category": "Keamanan Siber & Etika Digital",
+    "difficulty": "Sulit",
+    "question": "Dalam manajemen keamanan jaringan, apa makna dari istilah 'Zero-Day Vulnerability'?",
+    "options": [
+      "Celah keamanan yang baru ditemukan dan belum memiliki patch/perbaikan resmi dari vendor",
+      "Sistem yang tidak pernah dimatikan selama satu tahun",
+      "Serangan yang hanya terjadi pada tengah malam",
+      "Server yang memiliki nol pengguna aktif"
+    ],
+    "answer_index": 0,
+    "explanation": "Zero-day berarti pengembang memiliki 'nol hari' untuk memperbaiki celah tersebut sebelum berpotensi dieksploitasi oleh penyerang."
+  },
+  {
+    "id": "sec-15",
+    "category": "Keamanan Siber & Etika Digital",
+    "difficulty": "Sulit",
+    "question": "Mengapa penyimpanan password di database modern wajib menggunakan teknik 'Salting' sebelum dilakukan hashing (misalnya dengan bcrypt/Argon2)?",
+    "options": [
+      "Agar password yang sama menghasilkan hash yang berbeda sehingga kebal terhadap serangan Rainbow Table",
+      "Agar admin database bisa membaca password pengguna dalam bentuk teks biasa",
+      "Agar ukuran password selalu menjadi 4 karakter",
+      "Agar pengguna tidak perlu mengetik password saat login"
+    ],
+    "answer_index": 0,
+    "explanation": "Salt menambahkan string acak unik pada setiap password sebelum di-hash, sehingga dua pengguna dengan password sama tetap memiliki hash berbeda dan tidak bisa dicocokkan dengan tabel hash pra-komputasi."
   }
 ]

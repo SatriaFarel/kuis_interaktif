@@ -1,5 +1,6 @@
 """Unit test untuk memverifikasi bank soal dan logika penilaian kuis."""
 
+from collections import Counter
 import unittest
 
 from src.models import UserAnswer
@@ -17,8 +18,16 @@ class TestQuestionBank(unittest.TestCase):
     def setUp(self) -> None:
         self.questions = load_questions()
 
-    def test_load_questions_not_empty(self) -> None:
-        self.assertGreaterEqual(len(self.questions), 25)
+    def test_load_questions_balanced_75(self) -> None:
+        self.assertGreaterEqual(len(self.questions), 75)
+        ids = [q.id for q in self.questions]
+        self.assertEqual(len(ids), len(set(ids)))
+
+        cat_counts = Counter(q.category for q in self.questions)
+        self.assertEqual(len(cat_counts), 5)
+        for cat, count in cat_counts.items():
+            self.assertEqual(count, 15, f"Kategori {cat} harus berisi 15 soal")
+
         for q in self.questions:
             self.assertEqual(len(q.options), 4)
             self.assertIn(q.answer_index, range(4))
@@ -37,15 +46,24 @@ class TestQuestionBank(unittest.TestCase):
         self.assertEqual(set(shuffled.options), set(original.options))
 
     def test_build_quiz_set_filtering(self) -> None:
-        filtered = build_quiz_set(
+        filtered_cat = build_quiz_set(
+            self.questions,
+            category="Jaringan Komputer & Internet",
+            difficulty="Semua Tingkat",
+            num_questions=15,
+            seed=42,
+        )
+        self.assertEqual(len(filtered_cat), 15)
+
+        filtered_both = build_quiz_set(
             self.questions,
             category="Jaringan Komputer & Internet",
             difficulty="Mudah",
-            num_questions=10,
+            num_questions=5,
             seed=42,
         )
-        self.assertGreater(len(filtered), 0)
-        for q in filtered:
+        self.assertEqual(len(filtered_both), 5)
+        for q in filtered_both:
             self.assertEqual(q.category, "Jaringan Komputer & Internet")
             self.assertEqual(q.difficulty, "Mudah")
 
@@ -56,7 +74,6 @@ class TestQuizEngine(unittest.TestCase):
         self.assertEqual(calculate_points("Mudah", True, 1), 100)
         self.assertEqual(calculate_points("Mudah", True, 2), 125)
         self.assertEqual(calculate_points("Sulit", True, 5), 300)
-        # Streak bonus dibatasi maksimal +100
         self.assertEqual(calculate_points("Sulit", True, 10), 300)
 
     def test_evaluate_grade(self) -> None:

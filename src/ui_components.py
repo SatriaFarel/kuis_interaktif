@@ -36,12 +36,12 @@ def render_hero_banner() -> None:
 
 
 def render_sidebar_config(
+    all_questions: List[Question],
     categories: List[str],
     difficulties: List[str],
-    total_available: int,
     is_quiz_running: bool,
 ) -> QuizConfig:
-    """Merender panel pengaturan kuis di sidebar."""
+    """Merender panel pengaturan kuis di sidebar dengan jumlah soal dinamis sesuai filter."""
     with st.sidebar:
         st.header("🎛️ Pengaturan Kuis")
 
@@ -64,15 +64,28 @@ def render_sidebar_config(
             disabled=is_quiz_running,
         )
 
-        max_q = max(1, total_available)
-        default_q = min(10, max_q)
-        num_questions = st.slider(
-            "Jumlah Soal Maksimal",
-            min_value=1,
-            max_value=max_q,
-            value=default_q,
-            disabled=is_quiz_running,
+        matching_count = sum(
+            1
+            for q in all_questions
+            if (category == "Semua Kategori" or q.category == category)
+            and (difficulty == "Semua Tingkat" or q.difficulty == difficulty)
         )
+
+        if matching_count > 1:
+            default_q = min(10, matching_count)
+            num_questions = st.slider(
+                f"Jumlah Soal (Tersedia: {matching_count})",
+                min_value=1,
+                max_value=matching_count,
+                value=default_q,
+                disabled=is_quiz_running,
+            )
+        elif matching_count == 1:
+            st.info("Tersedia 1 soal yang cocok dengan filter.")
+            num_questions = 1
+        else:
+            st.warning("Belum ada soal untuk filter ini.")
+            num_questions = 1
 
         mode = st.radio(
             "Mode Kuis",
@@ -111,7 +124,7 @@ def render_welcome_screen(
     """Menampilkan halaman pembuka sebelum kuis dimulai."""
     col1, col2, col3 = st.columns(3)
     col1.metric("📚 Total Bank Soal", f"{len(all_questions)} Soal")
-    col2.metric("🎯 Soal Sesuai Filter", f"{min(config.num_questions, filtered_count)} Soal")
+    col2.metric("🎯 Soal Dipilih", f"{min(config.num_questions, filtered_count)} / {filtered_count} Tersedia")
     col3.metric("🧭 Mode Aktif", "Latihan" if "Latihan" in config.mode else "Ujian")
 
     st.subheader("Cakupan Materi Utama")
